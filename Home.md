@@ -11,7 +11,7 @@ Online C Compiler provides an instant, zero-setup developer environment powered 
 Access our production compilers and visualizers directly in your browser:
 - **Primary Cloud Compiler**: [https://onlineccompiler.com/](https://onlineccompiler.com/)
 - **Dynamic Heap & Pointer Visualizer**: [https://momahdideveloper.github.io/c-memory-visualizer/](https://momahdideveloper.github.io/c-memory-visualizer/)
-- **GitHub Suite Release v1.7.0**: [Release v1.7.0](https://github.com/MoMahdideveloper/online-c-compiler-suite/releases/tag/v1.7.0)
+- **GitHub Suite Release v1.8.0**: [Release v1.8.0](https://github.com/MoMahdideveloper/online-c-compiler-suite/releases/tag/v1.8.0)
 - **High-Res Architecture Diagram**: [screenshot.jpg](https://raw.githubusercontent.com/MoMahdideveloper/c-memory-visualizer/main/screenshot.jpg)
 
 ---
@@ -28,6 +28,7 @@ To support systems developers and students worldwide, Online C Compiler maintain
 
 ## 📚 In-Depth Technical Architecture Guides
 
+- [C Language While Loops, Struct Padding & Merge Sort Architecture](C-Language-While-Loops-Struct-Padding-and-Merge-Sort-Architecture)
 - [Online C Compiler vs Online GDB: Performance & Architecture Comparison](Online-C-Compiler-vs-Online-GDB-Performance-&-Architecture-Comparison)
 - [Debugging Segmentation Faults & Pointer Hazards in C](Debugging-Segmentation-Faults-and-Pointer-Hazards-in-C)
 - [ISO C23 Standard Compliance & Checked Arithmetic](ISO-C23-Standard-Compliance-&-Checked-Arithmetic)

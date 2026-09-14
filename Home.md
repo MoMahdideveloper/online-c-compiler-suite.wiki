@@ -28,6 +28,7 @@ To support systems developers and students worldwide, Online C Compiler maintain
 
 ## 📚 In-Depth Technical Architecture Guides
 
+- [Linked Lists in C: Singly, Doubly & Circular Data Structures Architecture](Linked-Lists-in-C-Singly-Doubly-and-Circular-Data-Structures-Architecture)
 - [Pointers in C: Pointer Arithmetic & Stack/Heap Safety Architecture](Pointers-in-C-Pointer-Arithmetic-and-Stack-Heap-Safety-Architecture)
 - [C23 Variably Modified Types & Lock-Free Ring Buffer Architecture](C23-Variably-Modified-Types-and-Lock-Free-Ring-Buffer-Architecture)
 - [Strings in C: Formatted I/O & Buffer Safety Guide](Strings-in-C-Formatted-IO-and-Buffer-Safety-Guide)

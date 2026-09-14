@@ -28,6 +28,7 @@ To support systems developers and students worldwide, Online C Compiler maintain
 
 ## 📚 In-Depth Technical Architecture Guides
 
+- [C23 Variably Modified Types & Lock-Free Ring Buffer Architecture](C23-Variably-Modified-Types-and-Lock-Free-Ring-Buffer-Architecture)
 - [Strings in C: Formatted I/O & Buffer Safety Guide](Strings-in-C-Formatted-IO-and-Buffer-Safety-Guide)
 - [C Language While Loops, Struct Padding & Merge Sort Architecture](C-Language-While-Loops-Struct-Padding-and-Merge-Sort-Architecture)
 - [Online C Compiler vs Online GDB: Performance & Architecture Comparison](Online-C-Compiler-vs-Online-GDB-Performance-&-Architecture-Comparison)
